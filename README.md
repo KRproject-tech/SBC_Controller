@@ -60,9 +60,12 @@ author = {Akio Yamano and Satomi Suzuki and Tsuyoshi Kimoto and Takashi Iwasa},
 }
 ````
 </details>
-[![](https://img.youtube.com/vi/ZmoQswbGZXU/0.jpg)](https://youtu.be/ZmoQswbGZXU)
 
+<div align="center">
+  
+[![](https://img.youtube.com/vi/ZmoQswbGZXU/hqdefault.jpg)](https://youtu.be/ZmoQswbGZXU)
 
+</div>
 
 ## Features
 
