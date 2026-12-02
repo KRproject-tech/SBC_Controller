@@ -60,7 +60,9 @@ author = {Akio Yamano and Satomi Suzuki and Tsuyoshi Kimoto and Takashi Iwasa},
 }
 ````
 </details>
-Movie: https://youtu.be/ZmoQswbGZXU?si=ONRCCkeVyBDt7wkz
+[![](https://img.youtube.com/vi/ZmoQswbGZXU/0.jpg)](https://youtu.be/ZmoQswbGZXU)
+
+
 
 ## Features
 
