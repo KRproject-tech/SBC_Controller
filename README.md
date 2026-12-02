@@ -1,6 +1,6 @@
 # SBC Controller v0 (`SBCC01-RP5`)
 
-Power management (5V/6A), supercapacitor backup, RS-485 communication, and 9-axis IMU expansion HAT for **Raspberry Pi 4 / 5**.
+Power management (5V/6A), supercapacitor backup, RS-485 communication, and 9-axis IMU expansion HAT for **Raspberry Pi 4 / 5** for Deep reinforcement learning-based control (DRL control).
 
 > [!NOTE]
 > This documentation is currently an AI-generated quick overview and may contain inaccuracies. Please verify all pinouts, jumper settings, and circuit details directly against the schematic (`SBC_controller_sch.pdf`) before assembling or powering the board.
